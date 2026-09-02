@@ -75,22 +75,28 @@ Measured results depend on the selected FPGA device, Vivado version, constraints
 
 | Item | Value |
 | ---- | ----- |
-| Board constraints | Basys3 rev B template in `constrs/basys3_master.xdc` |
+| Vivado Version | Vivado v2025.2 (64-bit) |
+| Board constraints | `constrs/basys3_master.xdc` |
 | Clock constraint | 10.00 ns period on `i_clk` |
 | Important default configuration | 100 MHz clock, 9,600 baud, 1 MHz SPI, CPOL=1, CPHA=1 |
-| Report type | No synthesis or implementation reports are present in the repository. |
+| Report type | Post-Implementation |
 
 ### Timing
 
 | Metric | Value |
 | ------ | ----- |
-| WNS / TNS / hold timing | Not measured in this repository. |
+| Worst Negative Slack (WNS) | `3.475 ns` |
+| Worst Hold Slack (WHS) | `0.060 ns` |
+| Worst Pulse Width Slack (WPWS) | `3.750 ns` |
 
 ### Utilization
 
 | Resource | Used |
 | -------- | ---- |
-| LUT / FF / BRAM / DSP / IO | Not measured in this repository. |
+| LUT | `453` |
+| LUTRAM | `96` |
+| FF | `300` |
+| IO | `33` |
 
 ## Verification
 
